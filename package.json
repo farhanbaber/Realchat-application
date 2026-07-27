@@ -1,0 +1,13 @@
+{
+  "name": "mini-chat-app",
+  "version": "1.0.0",
+  "description": "Mini real-time chat app built with React and Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "socket.io": "^4.7.2"
+  }
+}
